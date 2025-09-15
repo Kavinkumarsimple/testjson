@@ -8,6 +8,8 @@ function getData() {
     .catch((error) => console.log(`Error - ${error}`));
 }
 
+
+
 function processData(data) {
   let dirList = "";
   for (let i = 0; i < data.length; i++) {
